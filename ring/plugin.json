@@ -1,0 +1,12 @@
+{
+  "id": "ring",
+  "version": "1.0.0",
+  "files": [
+    "server/src/cli-ring.ts",
+    "server/src/ring.ts",
+    "server/src/routes/ring.ts",
+    "server/src/addons/ring/routes.ts",
+    "web/src/routes/Ring.tsx",
+    "web/src/ring-routes.tsx"
+  ]
+}

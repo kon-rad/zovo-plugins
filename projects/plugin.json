@@ -1,0 +1,31 @@
+{
+  "id": "projects",
+  "version": "1.0.0",
+  "files": [
+    "server/src/cli-projects.ts",
+    "server/src/cli-areas.ts",
+    "server/src/projects.ts",
+    "server/src/projects-report.ts",
+    "server/src/roadmap.ts",
+    "server/src/routes/projects.ts",
+    "server/src/features/projects/cli.ts",
+    "server/src/features/projects/cli-areas.ts",
+    "server/src/features/projects/cli-shared.ts",
+    "server/src/features/projects/routes.ts",
+    "server/src/features/projects/service/areas.ts",
+    "server/src/features/projects/service/context.ts",
+    "server/src/features/projects/service/history.ts",
+    "server/src/features/projects/service/index.ts",
+    "server/src/features/projects/service/pages.ts",
+    "server/src/features/projects/service/projects.ts",
+    "server/src/features/projects/service/report.ts",
+    "server/src/features/projects/service/review.ts",
+    "web/src/routes/Projects.tsx",
+    "web/src/routes/areas/AreaPage.tsx",
+    "web/src/routes/areas/Areas.tsx",
+    "web/src/routes/areas/ProjectDetail.tsx",
+    "web/src/routes/areas/ProjectList.tsx",
+    "web/src/routes/areas/parts.tsx",
+    "web/src/projects-routes.tsx"
+  ]
+}

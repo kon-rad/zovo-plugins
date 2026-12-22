@@ -1,0 +1,25 @@
+name: Packages
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  manifests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify package contents
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          seen = set()
+          for name in ['ring', 'projects']:
+              root = pathlib.Path(name)
+              manifest = json.loads((root / 'plugin.json').read_text())
+              assert manifest['id'] == name
+              files = manifest['files']
+              assert sorted(files) == sorted(str(p.relative_to(root)) for p in root.rglob('*') if p.is_file() and p.name != 'plugin.json')
+              for f in files:
+                  assert f.startswith(('server/src/', 'web/src/')) and f.endswith(('.ts', '.tsx'))
+                  assert f not in seen and not (root / f).is_symlink()
+                  seen.add(f)
+          PY
